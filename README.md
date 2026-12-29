@@ -1,8 +1,8 @@
-# Agent Eval Platform · 智能体评测平台
+# AI Eval Platform · 智能体评测平台
 
 智能体评测平台的独立开发仓库。管理端可以配置评测对象与评测集、创建任务、查看执行轨迹和评分，并向专家分发题目。专家端支持逐题打分和批量提交。
 
-项目从 [AI_Eval_Platform](https://github.com/ZZZEL/AI_Eval_Platform/tree/d17384efb7f91aaf9d027e04b607a4b5ed9efe1d) 的静态前端起步，包含 Python 协作服务、测试和开发文档。克隆后可独立运行，无需下载另一个仓库。
+项目从 [Agent-Eval-Platform](https://github.com/ZZZEL/Agent-Eval-Platform/tree/d17384efb7f91aaf9d027e04b607a4b5ed9efe1d) 的静态前端起步，包含 Python 协作服务、测试和开发文档。克隆后可独立运行，无需下载另一个仓库。
 
 ## 本地启动
 
