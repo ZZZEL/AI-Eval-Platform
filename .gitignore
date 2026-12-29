@@ -1,0 +1,34 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+.idea/
+.vscode/
+
+# Local services and generated files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+coverage/
+.pytest_cache/
+output/
+test-results/
+playwright-report/
+
+# Source exports and uploaded files
+/raw-data/
+/uploads/
+/agentcompass评测输出示例/
+*.zip
+*.tar
+!examples/image-agent/agent-review-example.tar

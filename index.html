@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能体评测平台 — Agent 全生命周期评测</title>
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/shell.css" />
+    <link rel="stylesheet" href="./assets/css/components.css" />
+    <link rel="stylesheet" href="./assets/css/results.css" />
+    <link rel="stylesheet" href="./assets/css/forms-dialogs.css" />
+    <link rel="stylesheet" href="./assets/css/agent-editor.css" />
+    <link rel="stylesheet" href="./assets/css/task-create.css" />
+    <link rel="stylesheet" href="./assets/css/resources.css" />
+    <link rel="stylesheet" href="./assets/css/workbench.css" />
+    <link rel="stylesheet" href="./assets/css/scoring.css" />
+    <link rel="stylesheet" href="./assets/css/login.css" />
+    <link rel="stylesheet" href="./assets/css/inbox.css" />
+    <link rel="stylesheet" href="./assets/css/review-workspace.css" />
+    <link rel="stylesheet" href="./assets/css/review-admin.css" />
+  </head>
+
+  <body>
+    <div class="m3-app">
+      <aside class="m3-drawer">
+        <div class="m3-brand">
+          <div class="m3-logo" aria-hidden="true">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.25"
+            >
+              <path d="M5 17v-4m5 4V7m5 10v-3" opacity=".68" />
+              <path d="m14 8 2.5 2.5L21 5" />
+            </svg>
+          </div>
+          <div>
+            <div class="m3-brand-title">Agent 评测工作台</div>
+          </div>
+        </div>
+        <nav class="m3-nav-list" id="navDrawer" aria-label="主导航"></nav>
+        <button
+          type="button"
+          class="m3-nav-item"
+          id="openExpert"
+          title="在新标签页打开专家端"
+          aria-label="专家端"
+        >
+          <span class="m3-nav-label">
+            <span class="m3-nav-icon" aria-hidden="true">
+              <svg
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.6"
+              >
+                <path d="M14 3h7v7M21 3 10 14M10 5H4v15h15v-6" />
+              </svg>
+            </span>
+            专家端
+          </span>
+        </button>
+        <div class="m3-drawer-footer">
+          <span>Agent Eval Edition</span>
+          <span class="mono">v1.0.0</span>
+        </div>
+      </aside>
+
+      <div class="m3-main">
+        <header class="m3-topbar">
+          <nav class="m3-breadcrumb" id="topBreadcrumb" aria-label="面包屑"></nav>
+          <div class="acct-wrap" id="account"></div>
+        </header>
+
+        <div class="m3-page-header" id="pageHeader"></div>
+
+        <main class="m3-canvas" id="pageCanvas">
+          <div class="m3-container" id="pageBody"></div>
+        </main>
+      </div>
+    </div>
+
+    <div class="m3-scrim" id="sheetScrim">
+      <div
+        class="m3-sheet"
+        id="sheetPanel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sheetTitle"
+        tabindex="-1"
+      >
+        <div class="m3-sheet-hd">
+          <span id="sheetBack"></span>
+          <div>
+            <h2 class="m3-sheet-title" id="sheetTitle">详情</h2>
+            <div class="m3-sheet-sub" id="sheetSub"></div>
+          </div>
+          <button class="m3-btn m3-btn-sm" id="sheetClose" aria-label="关闭面板">×</button>
+        </div>
+        <div class="m3-sheet-bd" id="sheetBody"></div>
+        <div class="m3-sheet-ft" id="sheetFoot"></div>
+      </div>
+    </div>
+
+    <div class="m3-snackbar-host top" id="topSnackbarHost" role="status" aria-live="polite"></div>
+    <div class="m3-snackbar-host" id="snackbarHost" role="status" aria-live="polite"></div>
+
+    <script defer src="./assets/vendor/js-yaml.min.js"></script>
+
+    <script defer src="./assets/data/official-catalog.js"></script>
+    <script defer src="./assets/data/experts.js"></script>
+    <script defer src="./assets/data/imported-runs.js"></script>
+    <script defer src="./assets/data/catalog.js"></script>
+    <script defer src="./assets/data/questions.js"></script>
+
+    <script defer src="./assets/js/core/store.js"></script>
+    <script defer src="./assets/js/core/ui.js"></script>
+    <script defer src="./assets/js/core/conversation.js"></script>
+    <script defer src="./assets/js/core/session.js"></script>
+    <script defer src="./assets/js/core/navigation.js"></script>
+    <script defer src="./assets/js/core/lists.js"></script>
+
+    <script defer src="./assets/js/resources/models.js"></script>
+    <script defer src="./assets/js/resources/archives.js"></script>
+    <script defer src="./assets/js/resources/agents.js"></script>
+    <script defer src="./assets/js/resources/attachments.js"></script>
+    <script defer src="./assets/js/resources/file-preview.js"></script>
+    <script defer src="./assets/js/resources/agent-editor.js"></script>
+    <script defer src="./assets/js/resources/benchmarks.js"></script>
+
+    <script defer src="./assets/js/tasks/overview.js"></script>
+    <script defer src="./assets/js/tasks/questions.js"></script>
+    <script defer src="./assets/js/tasks/create.js"></script>
+    <script defer src="./assets/js/tasks/simulator.js"></script>
+
+    <script defer src="./assets/js/results/overview.js"></script>
+    <script defer src="./assets/js/results/scores.js"></script>
+    <script defer src="./assets/js/results/trajectory.js"></script>
+
+    <script defer src="./assets/js/reviews/ledger.js"></script>
+    <script defer src="./assets/js/reviews/rubrics.js"></script>
+    <script defer src="./assets/js/reviews/assignments.js"></script>
+    <script defer src="./assets/js/reviews/directory.js"></script>
+    <script defer src="./assets/js/reviews/distribution.js"></script>
+    <script defer src="./assets/js/reviews/management.js"></script>
+
+    <script defer src="./assets/js/expert/login.js"></script>
+    <script defer src="./assets/js/expert/inbox.js"></script>
+    <script defer src="./assets/js/expert/scoring.js"></script>
+    <script defer src="./assets/js/expert/workspace.js"></script>
+
+    <script defer src="./assets/js/demo/examples.js"></script>
+    <script defer src="./assets/js/demo/imports.js"></script>
+
+    <script defer src="./assets/js/app.js"></script>
+  </body>
+</html>

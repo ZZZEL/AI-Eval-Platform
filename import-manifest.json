@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "importVersion": "agentcompass-four-v1",
+  "policy": "Four pinned tasks, attempt JSON, run metadata, logs and SOAP Markdown only; recursive credentials/endpoints and free-text redaction; SHA256 of original bytes only. Source directory read-only.",
+  "files": [
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/analysis_summary.json",
+      "bytes": 530,
+      "sha256": "425a5692733756c0537a5f7f5b271159efb281722bfc1af1d68705b42392c03a"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/analysis_summary.md",
+      "bytes": 479,
+      "sha256": "f97ecc0920cca8ec935bb098c5966ea68974f6ef7bd15b29cf8c19fc18e07ee2"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/details/normal/1--6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b/attempt-1/checkpoint.json",
+      "bytes": 234768,
+      "sha256": "72d85bfad9851e717053cb9e6d3b7e80dc2ee8963f930b1f0f0746ef97b49f48"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/details/normal/1--6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b/attempt-1/result.json",
+      "bytes": 223943,
+      "sha256": "3ca184985fc04003a74b77ad8bb059c76df9b19928aab9790017654db0b0eee2"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/details/normal/1--6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b/task.json",
+      "bytes": 216,
+      "sha256": "bec4311312150bee6a6111e46a52df2f41b68dcd4224a2f6f83d1265cdf29407"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/metrics.json",
+      "bytes": 1042,
+      "sha256": "a3ff6300ba08dea5091434ea46eaa870a9de57105fc1e7d4acb8d36a7db0c56a"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/params.json",
+      "bytes": 1168,
+      "sha256": "88cef368cea24803b0d05f15bcbb4b261c7375645925a1e587090431af6f18f7"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/progress.json",
+      "bytes": 588,
+      "sha256": "9c8ce835f43d319ae900a3d4e5206a064aa617f07f8ad19b5447f57436ec7109"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/progress.jsonl",
+      "bytes": 8292,
+      "sha256": "1bc49bcd534422da9d219fd4ba6a5d79af388172995a1dfffd5c8adecdfc4f2d"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/run.log",
+      "bytes": 11262,
+      "sha256": "780193032463c903cbbb12deac337f188a654f38893a490bb4d1b9f5f947411d"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/run_info.json",
+      "bytes": 4640,
+      "sha256": "001ab32c10b319337acf197d8ad221a0b8071fc45d51bc36acbc03c6bb21b9cf"
+    },
+    {
+      "path": "browsecomp/Sage-A1.5_browsecomp_naive_search_agent/20261211_150428/summary.md",
+      "bytes": 409,
+      "sha256": "ea035fdf080dc05266efb1964ae516264ed019b42d33c770939fe2637f57e4a8"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/analysis_summary.json",
+      "bytes": 545,
+      "sha256": "017f631cdc025e7acff3727789de6a84063cd3604577ebe4ca2d41d7d1084545"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/analysis_summary.md",
+      "bytes": 502,
+      "sha256": "1fb5d76005970fd4ca7ae2789dc76d9f1962bbf72977b2f30c54d29086d2b8bf"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/details/normal/1--6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b/attempt-1/checkpoint.json",
+      "bytes": 658493,
+      "sha256": "a87880b386541741989ad345ff340e0d37069f12cdf4d6f916d4a558d18f32ba"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/details/normal/1--6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b/attempt-1/result.json",
+      "bytes": 640669,
+      "sha256": "e71c2e5eb558af333f25fa1115fd8aaec0973352f249b8c993e62f42d6036829"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/details/normal/1--6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b/task.json",
+      "bytes": 224,
+      "sha256": "595261bf45713c88dff0af81acca49916faa54d92d8d75e4dce657839b177390"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/metrics.json",
+      "bytes": 11579,
+      "sha256": "c561d556b38314186aca1a85ede0bfebd961d4840140ba0e9ec6433e705d18d2"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/params.json",
+      "bytes": 1253,
+      "sha256": "35b11130c2181f7066d038e2d07b751c05853f3f1bceab7fd8fe40b04ccc70b5"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/progress.json",
+      "bytes": 597,
+      "sha256": "4b9ecac14d70132de366d0f006658799a623f865b930eaf7ae8a458802c79ed2"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/progress.jsonl",
+      "bytes": 7630,
+      "sha256": "68c4e7be67b5f710584db293ea90c8e762847cd7d4d9e1b0378daa4f4ba664cf"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/run.log",
+      "bytes": 7020,
+      "sha256": "7f06c5a942ccc4d3d71ec0da3f93799e54c11287c0a4da300c4056167a023b35"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/run_info.json",
+      "bytes": 5014,
+      "sha256": "d501423ab077bc7d78fe116057ead0b1756bff91c9900d68d8f1a29878a9b12f"
+    },
+    {
+      "path": "deepresearch_bench/Sage-A1.5_deepresearch_bench_naive_search_agent/20261211_200514/summary.md",
+      "bytes": 1509,
+      "sha256": "be14406d82678a6bb74b123b4b587d7c732f89fe59cea1f8d6a847cd1a14afe0"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/analysis_summary.json",
+      "bytes": 560,
+      "sha256": "a3ec9342873c75e316af401f16e0313e6b35105c583f475d8b7f3d68ce420cd7"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/analysis_summary.md",
+      "bytes": 508,
+      "sha256": "1dcdbc1d6f5e12461f536136c9b6078bba5ffa9067858e34706281259136901a"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/details/normal/0112fc9b-c3b2-4084-8993-5a4abb1f54f1--d0fec563af0611be8e619d1763b26ab9d76eb692535c186ac6f122a973432a8c/attempt-1/artifacts/gdpval_ac/workspace/mTBI_SOAP_note.md",
+      "bytes": 5365,
+      "sha256": "44436c1f629a76d5d608d3508688306609a236ad02d3bf099c3b4d3dc1e038b6"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/details/normal/0112fc9b-c3b2-4084-8993-5a4abb1f54f1--d0fec563af0611be8e619d1763b26ab9d76eb692535c186ac6f122a973432a8c/attempt-1/artifacts/gdpval_ac/workspace/mTBI_SOAP_note.pdf.md",
+      "bytes": 5358,
+      "sha256": "c596c58db60384d6bc96efbc8032ab7ff2569a18f8a3a3f86a0e07aae514b15c"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/details/normal/0112fc9b-c3b2-4084-8993-5a4abb1f54f1--d0fec563af0611be8e619d1763b26ab9d76eb692535c186ac6f122a973432a8c/attempt-1/checkpoint.json",
+      "bytes": 175267,
+      "sha256": "b5c6378e27e51a7fecd3ab705e3b67d7463464b8abf2353acbf1dae58a962c8c"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/details/normal/0112fc9b-c3b2-4084-8993-5a4abb1f54f1--d0fec563af0611be8e619d1763b26ab9d76eb692535c186ac6f122a973432a8c/attempt-1/result.json",
+      "bytes": 256512,
+      "sha256": "27c8eade5f25ebaf9ca8ec10afd28bdd298bdf7509adcc1d1fc67997c4e0ab1c"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/details/normal/0112fc9b-c3b2-4084-8993-5a4abb1f54f1--d0fec563af0611be8e619d1763b26ab9d76eb692535c186ac6f122a973432a8c/task.json",
+      "bytes": 16717,
+      "sha256": "d043bef631a5ad85447544ea475b6760c8c3b040af50693d72fa6932f1bec84b"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/metrics.json",
+      "bytes": 7088,
+      "sha256": "2ee607e2cc06db11850c6700127aacc8486f73e2c8e4cc669be7d9e44e980cc0"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/params.json",
+      "bytes": 1356,
+      "sha256": "13a11e3c242aebe845385dc19ce540125aba8b061505c860a3f4d50371de52de"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/progress.json",
+      "bytes": 571,
+      "sha256": "a5e3043f2fd94ad6bbf4b611f9f1b288e612ab9e48ae8309079391baf90ba1ef"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/progress.jsonl",
+      "bytes": 22038,
+      "sha256": "c9b7b8b94cc58cf4e0c749429a4281434fd00ce402f4adc57193206c09233c72"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/run.log",
+      "bytes": 12808,
+      "sha256": "aea1da87db91eac9feb4283373f80fc7267ef65e781ca12f1e73b900cf952528"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/run_info.json",
+      "bytes": 5429,
+      "sha256": "0fe37cc86d146a81125d2ae8506a385fac95f375b2d7d6dab282123e3b0f2f29"
+    },
+    {
+      "path": "gdpval_ac/Sage-A1.5_gdpval_ac_openclaw/20261211_155502/summary.md",
+      "bytes": 1002,
+      "sha256": "d0d8f8b135580c978c10c9c7593b1d29174480e2bf7f5a719007dc2332a40b52"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/analysis_summary.json",
+      "bytes": 541,
+      "sha256": "30c864e7282265ddfda3a5a294d4cbc639e0b3d00a07e10cd91627e445195aa1"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/analysis_summary.md",
+      "bytes": 495,
+      "sha256": "1c09a9e52a12d1a3bbe2b6d3504888db576f20e5cc5fabd4db1f9d0f24968d99"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/details/normal/6847465956a0f6376a605427--b5d58d3daa036c2599e68728d25f213b74c699e1aace36870cfc7afcca447e7a/attempt-1/checkpoint.json",
+      "bytes": 216915,
+      "sha256": "84794d88edf6c6cd5f97b0b35999872160cfc6fb6e03b12c1c675ffae3191ad4"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/details/normal/6847465956a0f6376a605427--b5d58d3daa036c2599e68728d25f213b74c699e1aace36870cfc7afcca447e7a/attempt-1/result.json",
+      "bytes": 239977,
+      "sha256": "2896078bb52071bc82ea431f0247e4f19b354d2743396b3b19c525e727fd7fc1"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/details/normal/6847465956a0f6376a605427--b5d58d3daa036c2599e68728d25f213b74c699e1aace36870cfc7afcca447e7a/task.json",
+      "bytes": 243,
+      "sha256": "463943afbaf0208623e7415767ef0421d742d0ba635aa93bf0f568a62c655ee3"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/metrics.json",
+      "bytes": 1081,
+      "sha256": "2142fd7e883733e295b3758fe85fefc1a0db24fbfa73943b46a461c1b8a608b8"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/params.json",
+      "bytes": 1196,
+      "sha256": "a3e15c6b40cccddcd12bf4852d1d4bf99cd1ad263584acbe9118de2571390833"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/progress.json",
+      "bytes": 593,
+      "sha256": "10481c1b247d5c9c8502ae58116e8260b40953b327893df57f4fcc4a6c200b6b"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/progress.jsonl",
+      "bytes": 8830,
+      "sha256": "ba86f96bae8de82dfd8091170927db9bb227c644f630d36130102777c0f052af"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/run.log",
+      "bytes": 10215,
+      "sha256": "d47cc7b977d2516fc5c9608ab0d381923283bdc60ab96536884d3f3b649b7e7b"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/run_info.json",
+      "bytes": 4696,
+      "sha256": "7fb9787c39190bb3b20b6ecc73a54e1a56f152fef1b416801325bd0f08c23301"
+    },
+    {
+      "path": "researchrubrics/Sage-A1.5_researchrubrics_naive_search_agent/20261211_152611/summary.md",
+      "bytes": 420,
+      "sha256": "84b52025f7fd91e29dacac941c83728e31cc0f7ec18d437fadf34308bd64fbda"
+    }
+  ]
+}

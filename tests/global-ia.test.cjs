@@ -1,0 +1,51 @@
+const vm=require('vm'),assert=require('assert');
+const appScripts = require('./load-app.cjs')();
+const expertEntry=appScripts.html.match(/<button\b[^>]*id="openExpert"[^>]*>[\s\S]*?<\/button>/)[0];
+assert.match(expertEntry,/aria-label="专家端"/);
+assert.match(expertEntry,/>\s*专家端\s*<\/span>/);
+assert.doesNotMatch(expertEntry,/切换到专家端/);
+const store={},nodes={},el=id=>nodes[id]||(nodes[id]={value:'',innerHTML:'',style:{},setAttribute(){},removeAttribute(){},classList:{add(){},remove(){},toggle(){},contains(){return false}},scrollTop:0});
+const ctx={crypto:require('node:crypto').webcrypto,console,assert,sessionStorage:{getItem:()=>'1'},window:{addEventListener(){}},document:{getElementById:el,body:{classList:{remove(){},toggle(){},contains(){return false}}},addEventListener(){},querySelectorAll(){return[]}},localStorage:{getItem:k=>store[k]||null,setItem:(k,v)=>store[k]=v,removeItem:k=>delete store[k]},URL,setTimeout(){},confirm:()=>true,location:{reload(){}}};ctx.crypto=require('node:crypto').webcrypto;vm.createContext(ctx);appScripts.run(ctx);
+vm.runInContext(`
+let notices=[];UI.snackbar=x=>notices.push(x);UI.openSheet=x=>globalThis.sheet=x;UI.closeSheet=()=>{};
+const run=wbRun('SIM-THREE-BENCH-24'),keys=run.tasks.map(t=>t.taskKey),machineBefore=JSON.stringify(run.original);
+assert.equal(wbBatches(run).length,1);
+assert.match(renderWorkbenchOverview(),/快捷操作/);
+assert.equal(typeof wbOpenBusiness,'undefined');
+assert.equal(typeof wbQueueTask,'undefined');
+view.businessForm=null;view.businessCase=null;openRunWizard();assert.ok(!('evaluationPlan' in wbSnapshot()));assert.ok(!document.getElementById('pageBody').innerHTML.includes('随机'));assert.ok(!document.getElementById('pageBody').innerHTML.includes('权重'));wiz.name='评审入口测试';submitRunWizard();const active=wbRun(state.runs[0].id);assert.equal(active.status,'运行中');assert.equal(wbBatches(active).length,0);
+wbOpenResult(run.id);
+const report=document.getElementById('pageBody').innerHTML;
+assert.equal(view.reportFocus,'machine');
+assert.deepEqual(Array.from(report.matchAll(/role="tab"[^>]*>([^<]+)</g),m=>m[1]),['评测集','题目']);assert.doesNotMatch(report,/逐题得分|题目评分明细/);
+assert.doesNotMatch(report,/历史参考|评审批次|复核/);assert.match(report,/专家评分/);
+wbOpenRun(run.id,'results');assert.ok(!document.getElementById('pageBody').innerHTML.includes('评审所选'));assert.ok(!document.getElementById('pageHeader').innerHTML.includes('评审所选'));assert.ok(document.getElementById('pageBody').innerHTML.includes('>分发</button>'));wbOpenTask(run.id,keys[0]);assert.doesNotMatch(document.getElementById('pageHeader').innerHTML,/wbBeginHuman|查看评审|查看评分/);assert.match(document.getElementById('pageHeader').innerHTML,/>查看结果</);assert.equal(view.samplePage.kind,'trace');assert.ok(document.getElementById('pageBody').innerHTML.includes('执行信息'));
+navTo('reviews');assert.match(document.getElementById('pageBody').innerHTML,/暂无评审任务/);assert.ok(!document.getElementById('pageHeader').innerHTML.includes('wbOpenDispatchPage'));
+for(const group of WB_NAV)for(const [id] of group.items)navTo(id);
+assert.equal(JSON.parse(localStorage.getItem(STORE_KEY)).humanBatches.filter(b=>b.runId===run.id).length,1);
+// Unrelated execution, scope, and resource persistence regression.
+view.businessCase=null;view.businessForm=null;wbComplete(active.id);const completed=wbRun(active.id);assert.equal(completed.tasks.length,8);assert.ok(wbHasReport(completed));assert.equal(completed.original.score,completed.tasks.filter(t=>t.correct).length/completed.tasks.length*100);
+wbOpenRun(completed.id,'results');wbSelectSample(completed.tasks[0].taskKey,true);
+assert.ok(wbSampleActions(completed).includes('>分发（1）</button>'));assert.ok(!wbSampleActions(completed).includes('disabled'));
+assert.doesNotMatch(wbSampleActions(completed)+document.getElementById('pageHeader').innerHTML,/复制配置|复测|重试异常|openRunWizard/);
+assert.equal(completed.snapshot.scopeMode,'all');assert.ok(!('baselineId' in completed.original));assert.ok(!('sourceRunId' in completed.snapshot));
+const completedBefore=JSON.stringify(completed.original);wbComplete(completed.id);assert.equal(JSON.stringify(completed.original),completedBefore);
+BENCHMARKS.push(['custom-batch-test','Custom','工具调用','静态','确定性匹配','text','none',true]);save();assert.ok(JSON.parse(localStorage.getItem(STORE_KEY)).customBenchmarks.some(x=>x[0]==='custom-batch-test'));
+
+// Global IA and explicit source chains.
+assert.deepEqual(WB_NAV.map(g=>g.section),['评测','资源','人员']);
+assert.deepEqual(WB_NAV[1].items.map(x=>x[1]),['模型','智能体','评测集']);
+assert.deepEqual(WB_NAV[2].items,[['directory','专家管理']]);
+assert(WB_NAV.every(g=>g.section.length===2));
+assert.equal(WB_NAV.flatMap(g=>g.items.map(x=>x[1])).join(), '评测任务,专家评审,评测结果,模型,智能体,评测集,专家管理');
+assert.deepEqual(WB_NAV[0].items.map(x=>x[1]),['评测任务','专家评审','评测结果']);
+assert.doesNotMatch(document.getElementById('navDrawer').innerHTML+document.getElementById('topBreadcrumb').innerHTML,/工作台|overview/);
+navTo('overview');assert.equal(view.module,'runs');assert.ok(!view.runId);
+wbOpenRun(run.id,'logs');assert.equal(view.runTab,'logs');wbOpenResult(run.id);assert.equal(view.runTab,'logs');assert.equal(view.reportFocus,'machine');
+assert.equal(view.runTab,'logs');assert.ok(document.getElementById('pageBody').innerHTML.includes('题目'));assert.ok(!document.getElementById('pageBody').innerHTML.includes('历史参考'));
+wbResultView('sample');assert.ok(document.getElementById('pageBody').innerHTML.includes('题目评分明细'));
+wbSourceTask();wbBackToResult();
+assert.equal(view.module,'results');assert.equal(view.analysis.mode,'sample');assert.equal(view.runTab,'logs');
+assert.equal(JSON.stringify(run.original),machineBefore);
+console.log('PASS navigation, result tabs, one ledger per run, legacy data and machine data');
+`,ctx);
